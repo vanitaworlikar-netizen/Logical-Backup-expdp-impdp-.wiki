@@ -42,4 +42,8 @@ When a user is created, a schema is automatically created with the same name.
 
 <img width="746" height="89" alt="image" src="https://github.com/user-attachments/assets/b4edbf42-a6cf-4af7-a951-810860cd16bc" />
 
+***
+In a new terminal session, I opened SQL*Plus, logged in as SYSDBA, and created a logical directory object named ORACLE_BACKUP pointing to the physical path /u01/oraclebackup for data export and import operations
+
+<img width="796" height="597" alt="image" src="https://github.com/user-attachments/assets/2da427fc-3350-4ce9-9a39-3ba71e3d8ae2" />
 
