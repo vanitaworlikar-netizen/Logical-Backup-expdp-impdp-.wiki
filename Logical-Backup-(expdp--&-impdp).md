@@ -74,5 +74,7 @@ When a user is created, a schema is automatically created with the same name.
 <img width="755" height="79" alt="image" src="https://github.com/user-attachments/assets/0e37af37-f366-4bcc-97f7-b1559304f57a" />
 
 ***
+****This command was used to open and view the log file, allowing verification of the Data Pump export process and checking for any errors.****
 
+<img width="793" height="51" alt="image" src="https://github.com/user-attachments/assets/58560e62-7e37-4c38-96b1-c88109df1b6c" />
 
