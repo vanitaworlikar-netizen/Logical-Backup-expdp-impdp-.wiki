@@ -10,9 +10,17 @@ RMAN physical backup works at the file level. It takes backup of full database f
 
 ***
 
-**What is the different between Logical Backup and Physical Backup?**
+**What is the difference between Logical Backup and Physical Backup?**
 
 <img width="492" height="219" alt="image" src="https://github.com/user-attachments/assets/4755fad4-2d70-4ab1-b0d3-d27680daffbc" />
 
 ***
 
+**What is the difference between User and Schema**
+
+* User = Login account (person who connects to database)
+* Schema = Objects (tables,data) owned by that user
+
+When a user is created, a schema is automatically created with the same name.
+
+***
