@@ -87,7 +87,7 @@ When a user is created, a schema is automatically created with the same name.
 <img width="806" height="497" alt="image" src="https://github.com/user-attachments/assets/f7b2c007-3bf1-47b1-9584-5eb2fc1bd6a3" />
 
 ***
-This command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.
+After switching to the first terminal, this command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.
 
 <img width="814" height="166" alt="image" src="https://github.com/user-attachments/assets/dfa837ec-b5b3-4b12-8fc5-6747f39f2eac" />
 
