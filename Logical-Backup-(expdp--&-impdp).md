@@ -24,3 +24,10 @@ RMAN physical backup works at the file level. It takes backup of full database f
 When a user is created, a schema is automatically created with the same name.
 
 ***
+**What is the added features in Data Pump (expdp / impdp)?**
+
+1. High Speed Performance : Data Pump is much faster than traditional exp/imp because it uses parallel processing.
+
+2. Parallel Processing : It can run multiple jobs at the same time to speed up export and import.
+
+3. Object-Level Backup (Single table,Schema,Entire database,Specific objects only)
