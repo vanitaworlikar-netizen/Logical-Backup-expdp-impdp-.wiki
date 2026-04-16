@@ -40,5 +40,6 @@ When a user is created, a schema is automatically created with the same name.
 ***
 **The directory /u01/oracle was created successfully using the mkdir command. After that, the ls -l command was used to verify the directory, and the output confirms that the directory exists and is currently empty in second terminal** **(Physcial directory)**
 
-<img width="757" height="100" alt="image" src="https://github.com/user-attachments/assets/b15cefe0-928e-4b98-acb3-667f80aac3cc" />
+<img width="746" height="89" alt="image" src="https://github.com/user-attachments/assets/b4edbf42-a6cf-4af7-a951-810860cd16bc" />
+
 
