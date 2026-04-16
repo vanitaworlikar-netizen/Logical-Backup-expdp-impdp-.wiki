@@ -87,9 +87,11 @@ When a user is created, a schema is automatically created with the same name.
 <img width="806" height="497" alt="image" src="https://github.com/user-attachments/assets/f7b2c007-3bf1-47b1-9584-5eb2fc1bd6a3" />
 
 ***
-After switching to the first terminal, this command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.
+**After switching to the first terminal, this command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.**
 
 <img width="814" height="166" alt="image" src="https://github.com/user-attachments/assets/dfa837ec-b5b3-4b12-8fc5-6747f39f2eac" />
 
 ***
+**A single table backup was taken using the expdp utility by using the TABLES parameter, which exports only the required table into a dump file along with a log file for verification.**
 
+<img width="804" height="457" alt="image" src="https://github.com/user-attachments/assets/32b70a0a-fd33-4f12-9287-0d8b3ccf167d" />
