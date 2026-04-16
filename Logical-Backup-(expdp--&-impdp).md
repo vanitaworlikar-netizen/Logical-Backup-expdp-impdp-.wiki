@@ -83,5 +83,3 @@ When a user is created, a schema is automatically created with the same name.
 ***
 
 
-
-***
