@@ -73,4 +73,6 @@ When a user is created, a schema is automatically created with the same name.
 
 <img width="755" height="79" alt="image" src="https://github.com/user-attachments/assets/0e37af37-f366-4bcc-97f7-b1559304f57a" />
 
+***
+
 
