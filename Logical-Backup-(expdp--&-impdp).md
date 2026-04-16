@@ -68,8 +68,8 @@ When a user is created, a schema is automatically created with the same name.
 
 <img width="806" height="455" alt="image" src="https://github.com/user-attachments/assets/19d631ac-fda3-49e9-a2ca-17ac6d36a1e7" />
 
-***
-****The ls -l /u01/oraclebackup/ command was executed to verify the contents of the physical directory, confirming the presence of the export dump file and log file.****
+**
+****After switching to the first terminal, the ls -l /u01/oraclebackup/ command was executed to verify the contents of the physical directory, confirming the presence of the export dump file and log file.****
 
 <img width="755" height="79" alt="image" src="https://github.com/user-attachments/assets/0e37af37-f366-4bcc-97f7-b1559304f57a" />
 
