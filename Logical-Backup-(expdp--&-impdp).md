@@ -48,3 +48,12 @@ When a user is created, a schema is automatically created with the same name.
 
 <img width="796" height="597" alt="image" src="https://github.com/user-attachments/assets/2da427fc-3350-4ce9-9a39-3ba71e3d8ae2" />
 
+***
+
+**The DBA_DIRECTORIES view is used to check all directories available in the database, along with their names and physical paths.**
+
+<img width="800" height="141" alt="image" src="https://github.com/user-attachments/assets/815b6fe0-bfc5-4556-b2b0-7208b1db4187" />
+
+***
+
+
