@@ -62,5 +62,12 @@ When a user is created, a schema is automatically created with the same name.
 <img width="771" height="183" alt="image" src="https://github.com/user-attachments/assets/56727d0f-32d2-418e-bbe2-98e9b8ac6297" />
 
 ***
+****A full database logical backup was performed using Oracle Data Pump (expdp). A directory was created and required permissions were granted. The expdp command with full=y was used to export all database objects into a dump file, along with a log file for tracking, and parallel processing was used to improve performance****
 
+<img width="801" height="481" alt="image" src="https://github.com/user-attachments/assets/8fe7a20d-26eb-4326-b36c-6ce89761b15e" />
 
+<img width="806" height="455" alt="image" src="https://github.com/user-attachments/assets/19d631ac-fda3-49e9-a2ca-17ac6d36a1e7" />
+
+***
+
+***
