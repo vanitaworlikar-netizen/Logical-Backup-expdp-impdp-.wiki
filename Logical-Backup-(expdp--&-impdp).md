@@ -31,3 +31,7 @@ When a user is created, a schema is automatically created with the same name.
 2. Parallel Processing : It can run multiple jobs at the same time to speed up export and import.
 
 3. Object-Level Backup (Single table,Schema,Entire database,Specific objects only)
+
+4. Network Mode Export : We can directly transfer data from one database to another without storing dump file locally.
+
+***
