@@ -35,3 +35,6 @@ When a user is created, a schema is automatically created with the same name.
 4. Network Mode Export : We can directly transfer data from one database to another without storing dump file locally.
 
 ***
+RMAN uses the control file as its repository to store backup information and supports both hot and cold backups, while logical backup (expdp/impdp) is object-level and mainly works as a hot backup.
+
+***
