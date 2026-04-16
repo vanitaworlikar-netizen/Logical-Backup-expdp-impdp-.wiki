@@ -84,6 +84,12 @@ When a user is created, a schema is automatically created with the same name.
 **The expdp command was executed to perform a schema-level logical backup of the HR schema, generating a dump file and log file with parallel processing enabled**
 
 <img width="815" height="494" alt="image" src="https://github.com/user-attachments/assets/75fe0cf3-a7ce-4155-bfea-0877faf827b0" />
-
 <img width="806" height="497" alt="image" src="https://github.com/user-attachments/assets/f7b2c007-3bf1-47b1-9584-5eb2fc1bd6a3" />
+
+***
+This command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.
+
+<img width="814" height="166" alt="image" src="https://github.com/user-attachments/assets/dfa837ec-b5b3-4b12-8fc5-6747f39f2eac" />
+
+***
 
