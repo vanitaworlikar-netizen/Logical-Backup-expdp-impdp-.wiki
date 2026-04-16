@@ -81,5 +81,9 @@ When a user is created, a schema is automatically created with the same name.
 <img width="836" height="493" alt="image" src="https://github.com/user-attachments/assets/ca96942e-5688-49ee-bfec-59e5f16314ff" />
 
 ***
+**The expdp command was executed to perform a schema-level logical backup of the HR schema, generating a dump file and log file with parallel processing enabled**
 
+<img width="815" height="494" alt="image" src="https://github.com/user-attachments/assets/75fe0cf3-a7ce-4155-bfea-0877faf827b0" />
+
+<img width="806" height="497" alt="image" src="https://github.com/user-attachments/assets/f7b2c007-3bf1-47b1-9584-5eb2fc1bd6a3" />
 
