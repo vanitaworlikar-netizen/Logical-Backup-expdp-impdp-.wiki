@@ -122,6 +122,7 @@ When a user is created, a schema is automatically created with the same name.
 <img width="906" height="497" alt="image" src="https://github.com/user-attachments/assets/d8c9e998-82db-4728-bf33-10900a49a751" />
 
 ***
+**The HR.EMPLOYEES table was exported successfully using a parameter file (oracle.par) with a query filter. The export executed without errors, but 0 rows were exported due to the condition (first_name LIKE 'p%') not matching any records. The dump file was created at /u01/oraclebackup/par_query1.dmp, confirming successful execution of a conditional export.**
 
 <img width="910" height="22" alt="image" src="https://github.com/user-attachments/assets/5a94a7bc-3835-4c1d-9e0a-1496c6e3959b" />
 
