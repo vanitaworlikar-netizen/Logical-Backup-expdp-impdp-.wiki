@@ -123,3 +123,6 @@ When a user is created, a schema is automatically created with the same name.
 
 ***
 
+<img width="910" height="22" alt="image" src="https://github.com/user-attachments/assets/5a94a7bc-3835-4c1d-9e0a-1496c6e3959b" />
+
+<img width="949" height="525" alt="image" src="https://github.com/user-attachments/assets/75b9e45f-1307-4920-b690-f419eccdd910" />
