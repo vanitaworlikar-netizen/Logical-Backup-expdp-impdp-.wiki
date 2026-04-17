@@ -102,3 +102,8 @@ When a user is created, a schema is automatically created with the same name.
 <img width="898" height="165" alt="image" src="https://github.com/user-attachments/assets/f7efea87-9744-4704-baf0-c09a71907d7a" />
 
 ***
+**The USERS tablespace was successfully exported using Oracle Data Pump. Both dump and log files were created in the specified directory, confirming a successful and complete backup operation.**
+
+<img width="885" height="488" alt="image" src="https://github.com/user-attachments/assets/f8103b9f-5f0c-4eef-8643-3e63dc447983" />
+
+***
