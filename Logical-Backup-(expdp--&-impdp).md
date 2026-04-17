@@ -94,4 +94,4 @@ When a user is created, a schema is automatically created with the same name.
 ***
 **A single table backup was taken using the expdp utility by using the TABLES parameter, which exports only the required table into a dump file along with a log file for verification.**
 
-<img width="804" height="457" alt="image" src="https://github.com/user-attachments/assets/32b70a0a-fd33-4f12-9287-0d8b3ccf167d" />
+<img width="890" height="493" alt="image" src="https://github.com/user-attachments/assets/357d91cf-99d6-46e7-80ab-921a83454cab" />
