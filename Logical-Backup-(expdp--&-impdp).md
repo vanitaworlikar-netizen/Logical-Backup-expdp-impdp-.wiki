@@ -97,7 +97,7 @@ When a user is created, a schema is automatically created with the same name.
 <img width="890" height="493" alt="image" src="https://github.com/user-attachments/assets/357d91cf-99d6-46e7-80ab-921a83454cab" />
 
 ***
-**The backup directory /u01/oraclebackup/ is properly configured and contains successful Oracle Data Pump exports, including full database, schema-level, and table-level backups. Each export has its corresponding .dmp file (data backup) and .log file (execution details), confirming that all backup jobs were completed successfully with proper logging.**
+**After switching to the first terminal, the backup directory /u01/oraclebackup/ is properly configured and contains successful Oracle Data Pump exports, including full database, schema-level, and table-level backups. Each export has its corresponding .dmp file (data backup) and .log file (execution details), confirming that all backup jobs were completed successfully with proper logging.**
 
 <img width="898" height="165" alt="image" src="https://github.com/user-attachments/assets/f7efea87-9744-4704-baf0-c09a71907d7a" />
 
