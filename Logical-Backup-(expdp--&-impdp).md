@@ -112,6 +112,7 @@ When a user is created, a schema is automatically created with the same name.
 <img width="876" height="201" alt="image" src="https://github.com/user-attachments/assets/94221e54-7f12-4db7-b2a8-a948d2d20acb" />
 
 ***
-**The HR.EMPLOYEES table was successfully exported using a query-based condition in Oracle Data Pump. Only selected rows matching the salary filter were exported, and both dump and log files were generated successfully, confirming a complete and successful operation.**
+**The HR.EMPLOYEES table was successfully exported using Oracle Data Pump with a query filter. The corrected syntax ensured proper execution and accurate extraction of only the required records, confirming a successful conditional backup.**
 
-<img width="909" height="504" alt="image" src="https://github.com/user-attachments/assets/d20fd114-e188-4f4e-b4fd-832584bbe100" />
+<img width="890" height="499" alt="image" src="https://github.com/user-attachments/assets/b4a9c2a0-616c-4d67-aba0-b71eba19d13d" />
+
