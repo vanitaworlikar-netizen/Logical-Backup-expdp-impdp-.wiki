@@ -107,3 +107,8 @@ When a user is created, a schema is automatically created with the same name.
 <img width="885" height="488" alt="image" src="https://github.com/user-attachments/assets/f8103b9f-5f0c-4eef-8643-3e63dc447983" />
 
 ***
+**After switching to the first terminal,the Oracle Data Pump backup directory is properly configured and contains successful full, schema, table, and tablespace-level exports with corresponding log files, confirming proper backup management.**
+
+<img width="876" height="201" alt="image" src="https://github.com/user-attachments/assets/94221e54-7f12-4db7-b2a8-a948d2d20acb" />
+
+***
