@@ -131,6 +131,6 @@ When a user is created, a schema is automatically created with the same name.
 <img width="918" height="490" alt="image" src="https://github.com/user-attachments/assets/89e49f48-c175-4186-923f-03845eeccbaa" />
 
 ***
-After switching to the first terminal,the /u01/oraclebackup directory was verified successfully using the ls -l command. It contains multiple Oracle Data Pump dump files (.dmp) and corresponding log files (.log) for full, schema, table, tablespace, and query-based backups. The presence of files like oracle_full.dmp, oracle_schema.dmp, oracle_multiquery.dmp, and par_query1.dmp confirms that various backup operations were executed successfully and stored in the designated directory.
+**After switching to the first terminal,the /u01/oraclebackup directory was verified successfully using the ls -l command. It contains multiple Oracle Data Pump dump files (.dmp) and corresponding log files (.log) for full, schema, table, tablespace, and query-based backups. The presence of files like oracle_full.dmp, oracle_schema.dmp, oracle_multiquery.dmp, and par_query1.dmp confirms that various backup operations were executed successfully and stored in the designated directory.**
 
 <img width="893" height="316" alt="image" src="https://github.com/user-attachments/assets/f7f51608-5da5-4ed8-b7ad-31a43872a622" />
