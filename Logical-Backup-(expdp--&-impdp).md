@@ -26,13 +26,10 @@ When a user is created, a schema is automatically created with the same name.
 ***
 **What is the added features in Data Pump (expdp / impdp)?**
 
-1. High Speed Performance : Data Pump is much faster than traditional exp/imp because it uses parallel processing.
-
-2. Parallel Processing : It can run multiple jobs at the same time to speed up export and import.
-
-3. Object-Level Backup (Single table,Schema,Entire database,Specific objects only)
-
-4. Network Mode Export : We can directly transfer data from one database to another without storing dump file locally.
+1. High Speed Performance – Faster than traditional export/import (uses parallel processing)
+2. Parallel Processing – Multiple jobs run simultaneously
+3. Object-Level Backup – Export/Import specific tables, schema, or full database
+4. Network Mode – Direct transfer between databases without dump file
 
 ***
 **RMAN uses the control file as its repository to store backup information and supports both hot and cold backups, while logical backup (expdp/impdp) is object-level and mainly works as a hot backup.**
