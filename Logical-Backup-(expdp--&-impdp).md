@@ -133,13 +133,17 @@ When a user is created, a schema is automatically created with the same name.
 <img width="1008" height="496" alt="image" src="https://github.com/user-attachments/assets/c8f826a3-aa15-46fe-bdf4-426e8bd2ec1b" />
 
 ***
-**The HR.EMPLOYEES table was exported successfully using a parameter file (oracle.par) with a query filter. The export executed without errors, but 0 rows were exported due to the condition (first_name LIKE 'p%') not matching any records. The dump file was created at /u01/oraclebackup/par_query1.dmp, confirming successful execution of a conditional export.**
+**To create a parameter file (parfile) for Oracle Data Pump export.**
 
-<img width="910" height="22" alt="image" src="https://github.com/user-attachments/assets/5a94a7bc-3835-4c1d-9e0a-1496c6e3959b" />
+<img width="1002" height="33" alt="image" src="https://github.com/user-attachments/assets/6cdc7cf5-174a-42ef-9440-04b5bf362c8a" />
 
-<img width="911" height="502" alt="image" src="https://github.com/user-attachments/assets/71f42039-b8ae-4c51-bd73-58dc3f6277af" />
+**The parameter file was successfully created with a query condition to filter employee records. It allows selective data export based on first_name starting with ‘P’, making the export process simple and efficient.**
 
-<img width="918" height="490" alt="image" src="https://github.com/user-attachments/assets/89e49f48-c175-4186-923f-03845eeccbaa" />
+<img width="1008" height="499" alt="image" src="https://github.com/user-attachments/assets/0d93e2dd-108d-4135-a740-208bd857ddee" />
+
+To perform Oracle Data Pump export using a parameter file (parfile) with a query filter.
+
+<img width="1005" height="485" alt="image" src="https://github.com/user-attachments/assets/7dcf18b1-6000-43b3-8abb-8cab2a4cb3c2" />
 
 ***
 **After switching to the first terminal,the /u01/oraclebackup directory was verified successfully using the ls -l command. It contains multiple Oracle Data Pump dump files (.dmp) and corresponding log files (.log) for full, schema, table, tablespace, and query-based backups. The presence of files like oracle_full.dmp, oracle_schema.dmp, oracle_multiquery.dmp, and par_query1.dmp confirms that various backup operations were executed successfully and stored in the designated directory.**
