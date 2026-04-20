@@ -75,9 +75,9 @@ When a user is created, a schema is automatically created with the same name.
 ***
 ****This command was used to open and view the log file, allowing verification of the Data Pump export process and checking for any errors.****
 
-<img width="793" height="51" alt="image" src="https://github.com/user-attachments/assets/58560e62-7e37-4c38-96b1-c88109df1b6c" />
+<img width="993" height="24" alt="image" src="https://github.com/user-attachments/assets/2e8d45c0-edc0-490c-83af-28c843aa13d2" />
 
-<img width="836" height="493" alt="image" src="https://github.com/user-attachments/assets/ca96942e-5688-49ee-bfec-59e5f16314ff" />
+<img width="1030" height="505" alt="image" src="https://github.com/user-attachments/assets/7ea724ac-863a-4208-aaad-43d276d98f22" />
 
 ***
 **The expdp command was executed to perform a schema-level logical backup of the HR schema, generating a dump file and log file with parallel processing enabled**
