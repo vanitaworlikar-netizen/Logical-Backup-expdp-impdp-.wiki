@@ -122,6 +122,12 @@ When a user is created, a schema is automatically created with the same name.
 <img width="1008" height="477" alt="image" src="https://github.com/user-attachments/assets/5eeab223-1fc9-47ae-b551-681041e89901" />
 
 ***
+All Data Pump export files and log files were successfully generated and verified in /u01/expbackup/. This confirms that full, schema, table, tablespace, and query-based exports were completed successfully.
+
+<img width="1002" height="240" alt="image" src="https://github.com/user-attachments/assets/33444be5-3786-4e91-8f06-1308c7312c10" />
+
+***
+
 **The HR.EMPLOYEES and HR.DEPARTMENTS tables were successfully exported using Oracle Data Pump with query filters. The export job executed correctly with conditional data extraction (salary < 8000 for employees and department_id < 100 for departments). The dump file was created successfully at /u01/oraclebackup/oracle_multiquery.dmp, and the job completed without errors, confirming a successful filtered backup operation.**
 
 <img width="906" height="497" alt="image" src="https://github.com/user-attachments/assets/d8c9e998-82db-4728-bf33-10900a49a751" />
