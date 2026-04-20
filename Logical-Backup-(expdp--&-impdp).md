@@ -127,4 +127,10 @@ When a user is created, a schema is automatically created with the same name.
 <img width="992" height="294" alt="image" src="https://github.com/user-attachments/assets/eb5340bc-1a3e-4e80-a33e-d92bae90487b" />
 
 ***
+**All Data Pump log files were successfully removed from the /u01/expbackup/ directory using the rm command with wildcard. This helps in maintaining clean storage and managing backup files efficiently.**
+
+<img width="1002" height="25" alt="image" src="https://github.com/user-attachments/assets/4afef11c-3f2c-4de7-b6ec-884ab7a88980" />
+
+***
+
 
