@@ -112,9 +112,9 @@ When a user is created, a schema is automatically created with the same name.
 <img width="1022" height="479" alt="image" src="https://github.com/user-attachments/assets/0dbfd128-fa03-41a2-bbc4-21bec22a1026" />
 
 ***
-**After switching to the first terminal,the Oracle Data Pump backup directory is properly configured and contains successful full, schema, table, and tablespace-level exports with corresponding log files, confirming proper backup management.**
+**After switching to the second terminal,All Data Pump export dump files and log files were successfully generated and verified in /u01/expbackup/. This confirms that full, schema, table, and tablespace exports were completed successfully..**
 
-<img width="876" height="201" alt="image" src="https://github.com/user-attachments/assets/94221e54-7f12-4db7-b2a8-a948d2d20acb" />
+<img width="985" height="204" alt="image" src="https://github.com/user-attachments/assets/82f69a85-7857-4cf8-bb06-c67906f18147" />
 
 ***
 **The HR.EMPLOYEES table was successfully exported using Oracle Data Pump with a query filter. The corrected syntax ensured proper execution and accurate extraction of only the required records, confirming a successful conditional backup.**
