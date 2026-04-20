@@ -41,9 +41,9 @@ When a user is created, a schema is automatically created with the same name.
 
 ***
 
-**In a second terminal session, I opened SQL*Plus, logged in as SYSDBA, and created a logical directory object named ORACLE_BACKUP pointing to the physical path /u01/oraclebackup for data export and import operations**
+**I created a logical directory object named EXP_BACKUP in Oracle using the CREATE DIRECTORY command from the first terminal, pointing to the physical path /u01/expbackup, which will be used for storing backup dump files**
 
-<img width="796" height="597" alt="image" src="https://github.com/user-attachments/assets/2da427fc-3350-4ce9-9a39-3ba71e3d8ae2" />
+<img width="769" height="486" alt="image" src="https://github.com/user-attachments/assets/b62c0817-6fbc-4484-aeb7-3e3b6c386c73" />
 
 ***
 
