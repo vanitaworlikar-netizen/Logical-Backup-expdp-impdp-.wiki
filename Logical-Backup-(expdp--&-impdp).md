@@ -99,7 +99,7 @@ When a user is created, a schema is automatically created with the same name.
 ***
 **A single table backup was taken using the expdp utility by using the TABLES parameter, which exports only the required table into a dump file along with a log file for verification.**
 
-<img width="890" height="493" alt="image" src="https://github.com/user-attachments/assets/357d91cf-99d6-46e7-80ab-921a83454cab" />
+<img width="1005" height="497" alt="image" src="https://github.com/user-attachments/assets/eadf0010-6381-459d-a75d-b8ba63c70123" />
 
 ***
 **After switching to the first terminal, the backup directory /u01/oraclebackup/ is properly configured and contains successful Oracle Data Pump exports, including full database, schema-level, and table-level backups. Each export has its corresponding .dmp file (data backup) and .log file (execution details), confirming that all backup jobs were completed successfully with proper logging.**
