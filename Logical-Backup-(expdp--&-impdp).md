@@ -119,7 +119,7 @@ When a user is created, a schema is automatically created with the same name.
 ***
 **The HR.EMPLOYEES table was successfully exported using Oracle Data Pump with a query filter. The corrected syntax ensured proper execution and accurate extraction of only the required records, confirming a successful conditional backup.**
 
-<img width="890" height="499" alt="image" src="https://github.com/user-attachments/assets/b4a9c2a0-616c-4d67-aba0-b71eba19d13d" />
+<img width="1008" height="477" alt="image" src="https://github.com/user-attachments/assets/5eeab223-1fc9-47ae-b551-681041e89901" />
 
 ***
 **The HR.EMPLOYEES and HR.DEPARTMENTS tables were successfully exported using Oracle Data Pump with query filters. The export job executed correctly with conditional data extraction (salary < 8000 for employees and department_id < 100 for departments). The dump file was created successfully at /u01/oraclebackup/oracle_multiquery.dmp, and the job completed without errors, confirming a successful filtered backup operation.**
