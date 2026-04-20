@@ -88,13 +88,13 @@ When a user is created, a schema is automatically created with the same name.
 
 **The expdp command was executed to perform a schema-level logical backup of the HR schema, generating a dump file and log file with parallel processing enabled**
 
-<img width="815" height="494" alt="image" src="https://github.com/user-attachments/assets/75fe0cf3-a7ce-4155-bfea-0877faf827b0" />
-<img width="806" height="497" alt="image" src="https://github.com/user-attachments/assets/f7b2c007-3bf1-47b1-9584-5eb2fc1bd6a3" />
+<img width="988" height="493" alt="image" src="https://github.com/user-attachments/assets/067a5137-886d-4da3-9844-491097d328e7" />
+<img width="995" height="501" alt="image" src="https://github.com/user-attachments/assets/7a3b7ae9-7f44-4ff8-b340-d8c424dc02bd" />
 
 ***
-**After switching to the first terminal, this command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.**
+**After switching to the second terminal, this command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.**
 
-<img width="814" height="166" alt="image" src="https://github.com/user-attachments/assets/dfa837ec-b5b3-4b12-8fc5-6747f39f2eac" />
+<img width="972" height="132" alt="image" src="https://github.com/user-attachments/assets/d6f9645d-5ee6-40a9-b4be-89bfc29d51bd" />
 
 ***
 **A single table backup was taken using the expdp utility by using the TABLES parameter, which exports only the required table into a dump file along with a log file for verification.**
