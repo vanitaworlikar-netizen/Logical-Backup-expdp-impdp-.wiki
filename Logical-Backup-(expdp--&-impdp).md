@@ -141,7 +141,7 @@ When a user is created, a schema is automatically created with the same name.
 
 <img width="1008" height="499" alt="image" src="https://github.com/user-attachments/assets/0d93e2dd-108d-4135-a740-208bd857ddee" />
 
-To perform Oracle Data Pump export using a parameter file (parfile) with a query filter.
+**To perform Oracle Data Pump export using a parameter file (parfile) with a query filter.**
 
 <img width="1005" height="485" alt="image" src="https://github.com/user-attachments/assets/7dcf18b1-6000-43b3-8abb-8cab2a4cb3c2" />
 
