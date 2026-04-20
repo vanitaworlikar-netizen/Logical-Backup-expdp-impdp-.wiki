@@ -80,6 +80,12 @@ When a user is created, a schema is automatically created with the same name.
 <img width="1030" height="505" alt="image" src="https://github.com/user-attachments/assets/7ea724ac-863a-4208-aaad-43d276d98f22" />
 
 ***
+**Data Pump dump files are binary in nature and cannot be viewed directly.**
+
+<img width="910" height="21" alt="image" src="https://github.com/user-attachments/assets/ddb85c8c-ba08-4216-8988-deeb6b99e633" />
+
+***
+
 **The expdp command was executed to perform a schema-level logical backup of the HR schema, generating a dump file and log file with parallel processing enabled**
 
 <img width="815" height="494" alt="image" src="https://github.com/user-attachments/assets/75fe0cf3-a7ce-4155-bfea-0877faf827b0" />
