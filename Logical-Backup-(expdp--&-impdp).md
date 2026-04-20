@@ -35,9 +35,9 @@ When a user is created, a schema is automatically created with the same name.
 **RMAN uses the control file as its repository to store backup information and supports both hot and cold backups, while logical backup (expdp/impdp) is object-level and mainly works as a hot backup.**
 
 ***
-**The directory /u01/oracle was created successfully using the mkdir command. After that, the ls -l command was used to verify the directory, and the output confirms that the directory exists and is currently empty in second terminal** **(Physcial directory)**
+**I created a new physical directory named /u01/expbackup using the mkdir command and verified that it was successfully created and is currently empty by listing its contents with the ls -l command in a second terminal**
 
-<img width="746" height="89" alt="image" src="https://github.com/user-attachments/assets/b4edbf42-a6cf-4af7-a951-810860cd16bc" />
+<img width="764" height="96" alt="image" src="https://github.com/user-attachments/assets/dc86e854-74f7-4e2c-9c31-b17d21f26d9b" />
 
 ***
 
