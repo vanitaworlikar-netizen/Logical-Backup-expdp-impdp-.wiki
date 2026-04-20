@@ -66,10 +66,11 @@ When a user is created, a schema is automatically created with the same name.
 
 <img width="994" height="488" alt="image" src="https://github.com/user-attachments/assets/1e0970f3-5d79-4a3a-a11b-e943a8891924" />
 
-**
-****After switching to the first terminal, the ls -l /u01/oraclebackup/ command was executed to verify the contents of the physical directory, confirming the presence of the export dump file and log file.****
+***
 
-<img width="755" height="79" alt="image" src="https://github.com/user-attachments/assets/0e37af37-f366-4bcc-97f7-b1559304f57a" />
+****After switching to a second terminal, the dump file and log file were successfully verified in /u01/oraclebackup/. This confirms that the Data Pump export operation was completed successfully without errors****
+
+<img width="961" height="114" alt="image" src="https://github.com/user-attachments/assets/a2aa8c95-7fa4-4951-9974-1c6d41aa50df" />
 
 ***
 ****This command was used to open and view the log file, allowing verification of the Data Pump export process and checking for any errors.****
