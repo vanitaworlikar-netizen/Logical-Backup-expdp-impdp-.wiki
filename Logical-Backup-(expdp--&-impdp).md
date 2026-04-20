@@ -68,11 +68,6 @@ When a user is created, a schema is automatically created with the same name.
 
 ***
 
-****After switching to a second terminal, the dump file and log file were successfully verified in /u01/oraclebackup/. This confirms that the Data Pump export operation was completed successfully without errors****
-
-<img width="961" height="114" alt="image" src="https://github.com/user-attachments/assets/a2aa8c95-7fa4-4951-9974-1c6d41aa50df" />
-
-***
 ****This command was used to open and view the log file, allowing verification of the Data Pump export process and checking for any errors.****
 
 <img width="993" height="24" alt="image" src="https://github.com/user-attachments/assets/2e8d45c0-edc0-490c-83af-28c843aa13d2" />
@@ -92,19 +87,10 @@ When a user is created, a schema is automatically created with the same name.
 <img width="995" height="501" alt="image" src="https://github.com/user-attachments/assets/7a3b7ae9-7f44-4ff8-b340-d8c424dc02bd" />
 
 ***
-**After switching to the second terminal, this command was executed to verify the contents of the backup directory, and the output confirms that both full database and schema-level export dump files along with their respective log files were successfully created.**
 
-<img width="972" height="132" alt="image" src="https://github.com/user-attachments/assets/d6f9645d-5ee6-40a9-b4be-89bfc29d51bd" />
-
-***
 **A single table backup was taken using the expdp utility by using the TABLES parameter, which exports only the required table into a dump file along with a log file for verification.**
 
 <img width="1005" height="497" alt="image" src="https://github.com/user-attachments/assets/eadf0010-6381-459d-a75d-b8ba63c70123" />
-
-***
-**After switching to the second terminal, the backup directory /u01/oraclebackup/ is properly configured and contains successful Oracle Data Pump exports, including full database, schema-level, and table-level backups. Each export has its corresponding .dmp file (data backup) and .log file (execution details), confirming that all backup jobs were completed successfully with proper logging.**
-
-<img width="978" height="174" alt="image" src="https://github.com/user-attachments/assets/f51b3d3e-e5df-4a5c-8022-1c152614cfe3" />
 
 ***
 **The USERS tablespace was successfully exported using Oracle Data Pump. Both dump and log files were created in the specified directory, confirming a successful and complete backup operation.**
@@ -112,19 +98,9 @@ When a user is created, a schema is automatically created with the same name.
 <img width="1022" height="479" alt="image" src="https://github.com/user-attachments/assets/0dbfd128-fa03-41a2-bbc4-21bec22a1026" />
 
 ***
-**After switching to the second terminal,All Data Pump export dump files and log files were successfully generated and verified in /u01/expbackup/. This confirms that full, schema, table, and tablespace exports were completed successfully..**
-
-<img width="985" height="204" alt="image" src="https://github.com/user-attachments/assets/82f69a85-7857-4cf8-bb06-c67906f18147" />
-
-***
 **The HR.EMPLOYEES table was successfully exported using Oracle Data Pump with a query filter. The corrected syntax ensured proper execution and accurate extraction of only the required records, confirming a successful conditional backup.**
 
 <img width="1008" height="477" alt="image" src="https://github.com/user-attachments/assets/5eeab223-1fc9-47ae-b551-681041e89901" />
-
-***
-**After switching to the second terminal, All Data Pump export files and log files were successfully generated and verified in /u01/expbackup/. This confirms that full, schema, table, tablespace, and query-based exports were completed successfully.**
-
-<img width="1002" height="240" alt="image" src="https://github.com/user-attachments/assets/33444be5-3786-4e91-8f06-1308c7312c10" />
 
 ***
 
