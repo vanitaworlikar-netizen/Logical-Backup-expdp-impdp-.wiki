@@ -122,7 +122,7 @@ When a user is created, a schema is automatically created with the same name.
 <img width="1008" height="477" alt="image" src="https://github.com/user-attachments/assets/5eeab223-1fc9-47ae-b551-681041e89901" />
 
 ***
-All Data Pump export files and log files were successfully generated and verified in /u01/expbackup/. This confirms that full, schema, table, tablespace, and query-based exports were completed successfully.
+**After switching to the second terminal, All Data Pump export files and log files were successfully generated and verified in /u01/expbackup/. This confirms that full, schema, table, tablespace, and query-based exports were completed successfully.**
 
 <img width="1002" height="240" alt="image" src="https://github.com/user-attachments/assets/33444be5-3786-4e91-8f06-1308c7312c10" />
 
