@@ -53,6 +53,8 @@ When a user is created, a schema is automatically created with the same name.
 
 <img width="995" height="503" alt="image" src="https://github.com/user-attachments/assets/67698bfa-dc22-4bf9-8266-ed0e2db9ad16" />
 
+***
+
 **The SYSTEM user password was changed using the ALTER USER command, and read and write privileges on the directory ORACLE_BACKUP were successfully granted to the SYSTEM user.**
 
 <img width="771" height="183" alt="image" src="https://github.com/user-attachments/assets/56727d0f-32d2-418e-bbe2-98e9b8ac6297" />
