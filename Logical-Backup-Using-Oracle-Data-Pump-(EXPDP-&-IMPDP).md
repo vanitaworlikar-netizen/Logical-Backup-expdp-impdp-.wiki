@@ -132,5 +132,7 @@ When a user is created, a schema is automatically created with the same name.
 <img width="1002" height="25" alt="image" src="https://github.com/user-attachments/assets/4afef11c-3f2c-4de7-b6ec-884ab7a88980" />
 
 ***
+**I deleted all .log files from the backup directory using the rm command. After checking with ls -l, only .dmp and .dump files remained, which are important for database recovery using IMPDP. I also noticed one file (test.lgo) was not deleted due to a different extension. This task helped me understand that dump files are important backups, while log files can be removed.**
 
+<img width="724" height="280" alt="image" src="https://github.com/user-attachments/assets/2753bf02-4f8d-4848-9909-23cc9d101790" />
 
